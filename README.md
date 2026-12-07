@@ -5,3 +5,5 @@
 **Accepted to AAAI 2027 (Main Track).**
 
 Code coming soon.
+
+[Supplementary material (PDF)](supplementary.pdf)
